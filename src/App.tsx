@@ -1,8 +1,5 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
+import AnimStudioApp from './anim/App';
 
 export default function App() {
-  return <div></div>;
+  return <AnimStudioApp />;
 }
